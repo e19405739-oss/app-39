@@ -8,6 +8,8 @@ A small Python web utility for the Enerji domain (module 0155). It serves a loca
 
 Politikalara uygun kriptografik rastgele parola oluşturur.
 
+> **Source status:** The current Python source contains an indentation error inside `hesapla()`. Python will raise an `IndentationError` before the application starts. This README describes the intended function based on the implementation; the source has not been represented as runnable or tested.
+
 ## Requirements
 
 - Python 3.9+
